@@ -46,22 +46,31 @@
         var complete = false;
         function render() {
           var status = document.getElementById('receiver-boot-phase');
-          if (status) status.textContent = phases[stage];
+          if (status && status.textContent !== phases[stage]) {
+            status.textContent = phases[stage];
+          }
           var details = document.getElementById('receiver-transport');
           if (details) {
-            details.textContent = transport;
-            details.hidden =
+            var hideDetails =
               complete || !transport || Date.now() - startedAt < 8000;
+            if (details.hidden !== hideDetails) details.hidden = hideDetails;
+            if (!hideDetails && details.textContent !== transport) {
+              details.textContent = transport;
+            }
           }
           var alert = document.getElementById('receiver-boot-error');
           if (alert) {
-            alert.hidden = !failure;
-            alert.textContent =
-              'TV-mottakeren stoppet (' +
-              failure +
-              '). ' +
-              runtime +
-              '. Koble fra Cast og prøv igjen.';
+            var hideAlert = !failure;
+            if (alert.hidden !== hideAlert) alert.hidden = hideAlert;
+            if (failure) {
+              var msg =
+                'TV-mottakeren stoppet (' +
+                failure +
+                '). ' +
+                runtime +
+                '. Koble fra Cast og prøv igjen.';
+              if (alert.textContent !== msg) alert.textContent = msg;
+            }
           }
         }
         function fail(name) {
@@ -123,8 +132,8 @@
         document.addEventListener('DOMContentLoaded', render);
       })();
     </script>
-    <script type="module" crossorigin src="./assets/cast-receiver-DdGjBWfB.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/cast-receiver-B0Qu2BUJ.css">
+    <script type="module" crossorigin src="./assets/cast-receiver-D9ljmSMs.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/cast-receiver-BYfdVy7T.css">
   </head>
   <body>
     <div id="app" role="status">
