@@ -1,0 +1,172 @@
+Privacy policy for Playzy
+
+Last updated: 29 December 2026
+Controller: Pyksel AS
+Contact: support@playzy.no
+
+Applies to the Playzy phone app (Android and iPhone), Playzy TV and the bug
+report form on playzy.no.
+
+This is an English translation. If it differs from the Norwegian version, the
+Norwegian version applies.
+
+
+IN SHORT
+
+Playzy is a party game. A phone (Android or iPhone) or an Android TV hosts the game on your own
+network. Playzy has no accounts, no analytics of its own, no ads and no cloud
+server of its own. Play data stays off Pyksel AS servers.
+
+
+WHAT IS PROCESSED, AND WHERE
+
+The player name you enter
+  Where: on the host device (phone or TV) and on the devices in the same game.
+  Why: to show who is playing, guessing and winning.
+  How long: on the host device only while the game is running. It is not stored
+  there after the host app is closed.
+
+Scanning a QR code on iPhone
+  When you choose to scan the QR code on the TV, Playzy uses the camera to read
+  the room link on the phone. The app does not store or send the camera images.
+  You can also paste the link without giving access to the camera.
+
+Optional profile picture
+  You can use a character, take a selfie or choose a picture on your device.
+  When you approve the crop, Playzy sends a small copy of 96 × 96 pixels to the
+  host device, which shares it with the devices in the room, including the TV.
+  The picture can be shown when you reconnect. You can switch to a character in
+  the lobby. When the room is deleted, the picture disappears from the game.
+
+Player name and reconnection key on your own phone
+  Where: locally in the browser or app on your own phone. This is your name,
+  the room code and a random key that only works for that room.
+  Why: so you get back into the same game if the connection drops, without
+  typing your name again.
+  How long: until you leave the room, restart the app or clear browser data.
+  The key stops working when the game on the host device has ended.
+
+Settings on the TV
+  Where: locally on the TV or in the Cast view.
+  Why: to remember sound settings and reconnect the TV view to the game.
+  How long: until app data or browser data is cleared.
+
+Guesses, answers, drawings and points
+  Where: on the host device, and they are shown on the TV and the phones in the
+  game.
+  Why: they are the game itself.
+  How long: the same as the player name.
+
+Your own quiz questions, Twist rules and language choice
+  Where: locally in the browser or app on your device.
+  Why: to remember your settings.
+  How long: until you clear browser data or uninstall the app.
+
+Technical connection information (local IP address)
+  Where: only on your local network.
+  Why: to connect the phones to the host.
+  How long: during the game.
+
+The game is not sent to us. The phones and the host communicate over your local
+network, and that includes the player names.
+
+
+THIRD-PARTY SERVICES
+
+Some parts of the game load content from the internet. These services then
+receive your IP address and ordinary technical information about your device or
+browser, as all websites do. They do not receive player names or game content
+from Playzy.
+
+Mapillary (Meta): street views in Geography.
+  Privacy policy: https://www.mapillary.com/privacy
+
+OpenFreeMap: map tiles for the map you guess on and the map on the TV.
+  Privacy policy: https://openfreemap.org/privacy
+
+Google Cast and Google Play services (Android phone app): When you cast from the
+phone app to a TV, Google handles the connection. According to Google, the Cast
+library in the phone app collects anonymous information about Cast usage:
+device discovery, sessions, device information and app information. The data is
+encrypted in transit, stored briefly and used to improve Cast. It is not shared
+with others. Neither we nor you can turn off this collection or delete the data.
+This is controlled by Google, not by us.
+  Google's description: https://developers.google.com/cast/docs/android_sender/data_disclosure
+  Google's privacy policy: https://policies.google.com/privacy
+
+Google Play reviews (Android phone app only): After a completed game, Google Play
+may show an optional review prompt. If you submit a review, Google Play
+handles your rating and any text. It can appear publicly on Google Play.
+In a closed test, Google may share it privately with the developer. You can
+delete your review from your Google Play account. The app stores locally
+whether it has tried to open the prompt, so it only tries once per installation.
+  Google's description: https://developer.android.com/guide/playcore/in-app-review#data-safety
+
+Google Cast on iPhone: When you cast from the iPhone app, Google handles the
+connection. According to Google, the Cast library for iOS collects diagnostic
+and performance data, a device ID, coarse location and information about how
+the Cast button is used. It is used for analytics and to make Cast work. It is
+not linked to you and not used for tracking. This is controlled by Google, not
+by us.
+  Google's privacy policy: https://policies.google.com/privacy
+
+AirPlay (iPhone): When you show the game on your TV with AirPlay, Apple handles
+the connection between the iPhone and the TV. Playzy sends no information to
+Apple.
+  Apple's privacy policy: https://www.apple.com/legal/privacy/
+
+Google (gstatic.com): the TV loads Google's Cast framework when you cast.
+
+GitHub Pages: the TV view for Cast is loaded from GitHub Pages.
+  Privacy policy: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+The Playzy TV app does not contain Google Play services or the Cast library.
+
+
+CHILDREN
+
+Playzy is a game for groups of friends and families. Pyksel AS does not collect
+personal data through the game itself. Player names do not have to be real names.
+
+
+BUG REPORTS ON PLAYZY.NO
+
+When you submit a bug report, the information you enter is sent to the Playzy
+support inbox at Pyksel AS. We use the report to investigate the bug. Email is
+optional and is used to reply or ask for more details. The form uses a temporary
+cookie to verify the submission. Contact support@playzy.no to ask about
+your report or request its deletion.
+
+
+APP PERMISSIONS
+
+Internet and network state: to run the local game server and load street views
+and maps.
+
+Wi-Fi state, multicast and nearby devices (Android phone app): to find TVs on the
+network when you want to cast. The permission is not used to find your
+location.
+
+Camera (phone app only): to take a selfie if you choose to, and to scan the QR
+code on the TV with iPhone. You can play without giving access.
+
+Notifications and foreground service (Android): to keep the game running while
+you play, with a visible notification.
+
+Local network (iPhone): the iPhone asks whether Playzy may use the local
+network. It is needed so guests can connect to the game, and to find TVs when
+you want to cast. The permission is not used to find your location. On iPhone,
+Playzy keeps the screen on while the app is open and uses no background modes.
+
+
+YOUR RIGHTS
+
+Play data stays on your devices. You delete local data by ending the game, uninstalling
+the app or clearing browser data. If you have questions, contact
+support@playzy.no. You can also complain to the Norwegian Data Protection Authority (Datatilsynet): https://www.datatilsynet.no
+
+
+CHANGES
+
+If Playzy changes so that new information is processed, we will update this
+policy before the change takes effect.

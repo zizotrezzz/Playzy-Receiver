@@ -1,0 +1,185 @@
+Politique de confidentialité de Playzy
+
+Dernière mise à jour : 29 décembre 2026
+Responsable : Pyksel AS
+Contact : support@playzy.no
+
+Elle s’applique aux applis Playzy pour téléphone (Android et iPhone) et Playzy TV,
+ainsi qu’au formulaire de signalement de bugs sur playzy.no.
+
+Ce texte est une traduction. S’il diffère de la version norvégienne, c’est la
+version norvégienne qui s’applique.
+
+
+EN BREF
+
+Playzy est un jeu pour jouer en groupe. Un téléphone (Android ou iPhone) ou une
+Android TV héberge la partie sur ton propre réseau. Playzy n’a ni compte, ni outil
+d’analyse à lui, ni publicité, ni serveur à lui dans le cloud. Les données de jeu
+ne sont pas envoyées à Pyksel AS.
+
+
+QUELLES DONNÉES SONT TRAITÉES, ET OÙ
+
+Le nom de joueur que tu saisis
+  Où : sur l’appareil hôte (téléphone ou télé) et sur les appareils de la même
+  partie.
+  Pourquoi : pour montrer qui joue, qui devine et qui gagne.
+  Combien de temps : sur l’appareil hôte, seulement pendant la partie. Il n’y est
+  pas conservé après la fermeture de l’appli hôte.
+
+Scan d’un code QR sur iPhone
+  Quand tu choisis de scanner le code QR de la télé, Playzy utilise l’appareil
+  photo pour lire le lien du salon sur le téléphone. L’appli n’enregistre pas et
+  n’envoie pas ces images. Tu peux aussi coller le lien sans donner accès à
+  l’appareil photo.
+
+Photo de profil facultative
+  Tu peux utiliser un personnage, prendre un selfie ou choisir une photo sur ton
+  appareil. Quand tu valides le cadrage, Playzy envoie une petite copie de
+  96 × 96 pixels à l’appareil hôte, qui la partage avec les appareils du salon, y
+  compris la télé. La photo peut s’afficher quand tu te reconnectes. Tu peux
+  revenir à un personnage avant le début de la partie. Quand le salon est supprimé,
+  la photo disparaît du jeu.
+
+Nom de joueur et clé de reconnexion sur ton téléphone
+  Où : dans le navigateur ou l’appli de ton propre téléphone. Il s’agit de ton nom,
+  du code du salon et d’une clé aléatoire valable seulement pour ce salon.
+  Pourquoi : pour que tu retrouves la même partie si la connexion est coupée, sans
+  ressaisir ton nom.
+  Combien de temps : jusqu’à ce que tu quittes le salon, recommences dans l’appli ou
+  effaces les données du navigateur. La clé ne fonctionne plus une fois la partie
+  terminée sur l’appareil hôte.
+
+Réglages sur la télé
+  Où : sur la télé elle-même ou dans l’affichage Cast.
+  Pourquoi : pour retenir les réglages du son et reconnecter la télé à la partie.
+  Combien de temps : jusqu’à l’effacement des données de l’appli ou du navigateur.
+
+Réponses, dessins et points
+  Où : sur l’appareil hôte ; ils s’affichent sur la télé et les téléphones de la
+  partie.
+  Pourquoi : c’est le jeu lui-même.
+  Combien de temps : comme le nom de joueur.
+
+Tes propres questions, les règles de Twist et la langue choisie
+  Où : dans le navigateur ou l’appli de ton appareil.
+  Pourquoi : pour retenir tes réglages.
+  Combien de temps : jusqu’à ce que tu effaces les données du navigateur ou
+  désinstalles l’appli.
+
+Informations techniques de connexion (adresse IP locale)
+  Où : seulement sur ton réseau local.
+  Pourquoi : pour relier les téléphones à l’hôte.
+  Combien de temps : pendant la partie.
+
+La partie ne nous est pas envoyée. Les téléphones et l’hôte communiquent sur ton
+réseau local, et cela vaut aussi pour les noms des joueurs.
+
+
+SERVICES TIERS
+
+Certaines parties du jeu chargent du contenu depuis Internet. Ces services
+reçoivent alors ton adresse IP et des informations techniques courantes sur ton
+appareil ou ton navigateur, comme tout site web. Playzy ne leur transmet ni noms
+de joueurs ni contenu de la partie.
+
+Mapillary (Meta) : images de rue dans Géographie.
+  Politique de confidentialité : https://www.mapillary.com/privacy
+
+OpenFreeMap : cartes pour deviner et carte sur la télé.
+  Politique de confidentialité : https://openfreemap.org/privacy
+
+Google Cast et les services Google Play (appli pour téléphone Android) : quand tu
+diffuses du téléphone vers une télé, c’est Google qui gère la connexion. Selon
+Google, la bibliothèque Cast de l’appli recueille des informations anonymes sur
+l’utilisation de Cast : recherche d’appareils, sessions, informations sur
+l’appareil et sur l’appli. Ces données sont chiffrées pendant l’envoi, conservées
+peu de temps et servent à améliorer Cast. Elles ne sont pas partagées. Ni toi ni
+nous ne pouvons désactiver cette collecte ou supprimer ces données. C’est Google
+qui la contrôle, pas nous.
+  Description de Google : https://developers.google.com/cast/docs/android_sender/data_disclosure
+  Politique de confidentialité de Google : https://policies.google.com/privacy
+
+Avis Google Play (appli pour téléphone Android seulement) : après une partie
+terminée, Google Play peut afficher une fenêtre facultative pour noter l’appli. Si
+tu envoies un avis, Google Play gère les étoiles et le texte. L’avis peut être
+public sur Google Play. Lors d’un test fermé, Google peut le partager en privé avec
+le développeur. Tu peux supprimer ton avis depuis ton compte Google Play. L’appli
+retient sur l’appareil si elle a déjà essayé d’ouvrir cette fenêtre, pour ne le
+faire qu’une fois par installation.
+  Description de Google : https://developer.android.com/guide/playcore/in-app-review#data-safety
+
+Google Cast sur iPhone : quand tu diffuses depuis l’appli iPhone, c’est Google qui
+gère la connexion. Selon Google, la bibliothèque Cast pour iOS recueille des données
+de diagnostic et de performance, un identifiant d’appareil, une position
+approximative et des informations sur l’utilisation du bouton Cast. Elles servent à
+l’analyse et au fonctionnement de Cast. Elles ne sont pas liées à toi et ne servent
+pas à te suivre. C’est Google qui les contrôle, pas nous.
+  Politique de confidentialité de Google : https://policies.google.com/privacy
+
+AirPlay (iPhone) : quand tu affiches la partie sur la télé avec AirPlay, c’est Apple
+qui gère la connexion entre l’iPhone et la télé. Playzy n’envoie aucune donnée à
+Apple.
+  Politique de confidentialité d’Apple : https://www.apple.com/legal/privacy/
+
+Google (gstatic.com) : la télé charge le système Cast de Google quand tu diffuses.
+
+GitHub Pages : l’affichage télé pour Cast est chargé depuis GitHub Pages.
+  Politique de confidentialité : https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+L’appli Playzy TV ne contient ni les services Google Play ni la bibliothèque Cast.
+
+
+ENFANTS
+
+Playzy est un jeu pour les groupes d’amis et les familles. Pyksel AS ne recueille
+pas de données personnelles dans le jeu. Les noms des joueurs n’ont pas besoin
+d’être de vrais noms.
+
+
+SIGNALEMENTS DE BUGS SUR PLAYZY.NO
+
+Quand tu envoies un signalement, les informations saisies arrivent dans la boîte de
+support de Playzy chez Pyksel AS. Nous nous en servons pour étudier le bug. L’e-mail
+est facultatif et sert à te répondre ou à demander des précisions. Le formulaire
+utilise un cookie temporaire pour vérifier l’envoi. Écris à support@playzy.no pour
+poser une question sur ton signalement ou demander sa suppression.
+
+
+AUTORISATIONS DE L’APPLI
+
+Internet et état du réseau : pour faire tourner le serveur de jeu local et charger
+les images de rue et les cartes.
+
+État du Wi-Fi, multidiffusion et appareils à proximité (appli pour téléphone
+Android) : pour trouver les télés du réseau quand tu veux diffuser. Cette
+autorisation ne sert pas à connaître ta position.
+
+Appareil photo (appli pour téléphone seulement) : pour prendre un selfie si tu le
+souhaites et pour scanner le code QR de la télé avec l’iPhone. Tu peux jouer sans
+donner accès.
+
+Notifications et service au premier plan (Android) : pour garder la partie active
+pendant que tu joues, avec une notification visible.
+
+Réseau local (iPhone) : l’iPhone demande si Playzy peut utiliser le réseau local.
+C’est nécessaire pour que les invités se connectent à la partie et pour trouver les
+télés quand tu veux diffuser. Cette autorisation ne sert pas à connaître ta
+position. Sur iPhone, Playzy garde l’écran allumé tant que l’appli est ouverte et
+n’utilise aucun mode en arrière-plan.
+
+
+TES DROITS
+
+Les données de jeu restent sur tes appareils. Tu les supprimes en terminant la
+partie, en désinstallant l’appli ou en effaçant les données du navigateur. Pour
+toute question, écris à support@playzy.no. Tu peux aussi adresser une plainte à
+l’autorité norvégienne de protection des données (Datatilsynet) :
+https://www.datatilsynet.no
+
+
+MODIFICATIONS
+
+Si Playzy change et que de nouvelles données sont traitées, nous mettrons à jour
+cette politique avant l’entrée en vigueur du changement.

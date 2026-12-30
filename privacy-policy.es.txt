@@ -1,0 +1,182 @@
+Política de privacidad de Playzy
+
+Última actualización: 29 de diciembre de 2026
+Responsable: Pyksel AS
+Contacto: support@playzy.no
+
+Se aplica a las apps Playzy para teléfono (Android y iPhone) y Playzy TV, y al
+formulario de errores de playzy.no.
+
+Este texto es una traducción. Si hay diferencias con la versión en noruego,
+vale la versión en noruego.
+
+
+EN POCAS PALABRAS
+
+Playzy es un juego para grupos. Un teléfono (Android o iPhone) o una Android TV
+aloja la partida en tu propia red. Playzy no tiene cuentas, ni análisis propio,
+ni publicidad, ni un servidor propio en la nube. Los datos de la partida no se
+envían a Pyksel AS.
+
+
+QUÉ DATOS SE TRATAN Y DÓNDE
+
+El nombre de jugador que escribes
+  Dónde: en el dispositivo anfitrión (teléfono o TV) y en los dispositivos de la
+  misma partida.
+  Por qué: para mostrar quién juega, quién adivina y quién gana.
+  Cuánto tiempo: en el dispositivo anfitrión, solo mientras dura la partida. No
+  se guarda allí después de cerrar la app anfitriona.
+
+Escanear un código QR con el iPhone
+  Cuando decides escanear el código QR de la TV, Playzy usa la cámara para leer
+  el enlace de la sala en el teléfono. La app no guarda ni envía las imágenes de
+  la cámara. También puedes pegar el enlace sin dar acceso a la cámara.
+
+Foto de perfil opcional
+  Puedes usar un personaje, tomarte un selfi o elegir una foto del dispositivo.
+  Cuando apruebas el recorte, Playzy envía una copia pequeña de 96 × 96 píxeles
+  al dispositivo anfitrión, que la comparte con los dispositivos de la sala,
+  incluida la TV. La foto puede mostrarse cuando vuelves a conectarte. Puedes
+  cambiar a un personaje antes de empezar. Cuando se elimina la sala, la foto
+  desaparece del juego.
+
+Nombre de jugador y clave de reconexión en tu teléfono
+  Dónde: en el navegador o en la app de tu propio teléfono. Son tu nombre, el
+  código de la sala y una clave aleatoria que solo sirve para esa sala.
+  Por qué: para que vuelvas a la misma partida si se corta la conexión, sin
+  escribir tu nombre otra vez.
+  Cuánto tiempo: hasta que sales de la sala, empiezas de nuevo en la app o borras
+  los datos del navegador. La clave deja de funcionar cuando termina la partida
+  en el dispositivo anfitrión.
+
+Ajustes en la TV
+  Dónde: en la propia TV o en la pantalla de Cast.
+  Por qué: para recordar los ajustes de sonido y volver a conectar la TV a la
+  partida.
+  Cuánto tiempo: hasta que se borran los datos de la app o del navegador.
+
+Respuestas, dibujos y puntos
+  Dónde: en el dispositivo anfitrión, y se muestran en la TV y en los teléfonos
+  de la partida.
+  Por qué: son el juego en sí.
+  Cuánto tiempo: igual que el nombre de jugador.
+
+Tus propias preguntas, las reglas de Twist y el idioma elegido
+  Dónde: en el navegador o en la app de tu dispositivo.
+  Por qué: para recordar tus ajustes.
+  Cuánto tiempo: hasta que borras los datos del navegador o desinstalas la app.
+
+Información técnica de conexión (dirección IP local)
+  Dónde: solo en tu red local.
+  Por qué: para conectar los teléfonos con el anfitrión.
+  Cuánto tiempo: durante la partida.
+
+La partida no se nos envía. Los teléfonos y el anfitrión se comunican por tu red
+local, y eso incluye los nombres de los jugadores.
+
+
+SERVICIOS DE TERCEROS
+
+Algunas partes del juego cargan contenido de Internet. Esos servicios reciben tu
+dirección IP y datos técnicos habituales del dispositivo o del navegador, como
+cualquier sitio web. No reciben de Playzy nombres de jugadores ni contenido de la
+partida.
+
+Mapillary (Meta): imágenes de calles en Geografía.
+  Política de privacidad: https://www.mapillary.com/privacy
+
+OpenFreeMap: mapas para adivinar y para la TV.
+  Política de privacidad: https://openfreemap.org/privacy
+
+Google Cast y los servicios de Google Play (app para teléfonos Android): cuando
+envías la partida del teléfono a una TV, Google gestiona la conexión. Según
+Google, la biblioteca de Cast de la app recopila información anónima sobre el uso
+de Cast: búsqueda de dispositivos, sesiones, información del dispositivo y de la
+app. Los datos se cifran durante el envío, se guardan poco tiempo y se usan para
+mejorar Cast. No se comparten con otros. Ni tú ni nosotros podemos desactivar esta
+recopilación ni borrar los datos. Lo controla Google, no nosotros.
+  Descripción de Google: https://developers.google.com/cast/docs/android_sender/data_disclosure
+  Política de privacidad de Google: https://policies.google.com/privacy
+
+Reseñas de Google Play (solo la app para teléfonos Android): después de una
+partida completa, Google Play puede mostrar una ventana opcional para valorar la
+app. Si envías una reseña, Google Play gestiona las estrellas y el texto. La
+reseña puede ser pública en Google Play. En una prueba cerrada, Google puede
+compartirla en privado con el desarrollador. Puedes borrar la reseña desde tu
+cuenta de Google Play. La app guarda en el dispositivo si ya intentó abrir esa
+ventana, para intentarlo solo una vez por instalación.
+  Descripción de Google: https://developer.android.com/guide/playcore/in-app-review#data-safety
+
+Google Cast en el iPhone: cuando envías la partida desde la app de iPhone, Google
+gestiona la conexión. Según Google, la biblioteca de Cast para iOS recopila datos
+de diagnóstico y rendimiento, un identificador del dispositivo, la ubicación
+aproximada e información sobre el uso del botón de Cast. Se usa para análisis y
+para que Cast funcione. No se vincula contigo ni se usa para rastrearte. Lo
+controla Google, no nosotros.
+  Política de privacidad de Google: https://policies.google.com/privacy
+
+AirPlay (iPhone): cuando muestras la partida en la TV con AirPlay, Apple gestiona
+la conexión entre el iPhone y la TV. Playzy no envía datos a Apple.
+  Política de privacidad de Apple: https://www.apple.com/legal/privacy/
+
+Google (gstatic.com): la TV carga el sistema Cast de Google cuando envías la
+partida.
+
+GitHub Pages: la pantalla de TV para Cast se carga desde GitHub Pages.
+  Política de privacidad: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+La app Playzy TV no contiene los servicios de Google Play ni la biblioteca de
+Cast.
+
+
+MENORES
+
+Playzy es un juego para grupos de amigos y familias. Pyksel AS no recopila datos
+personales a través del juego. Los nombres de los jugadores no tienen que ser
+reales.
+
+
+INFORMES DE ERRORES EN PLAYZY.NO
+
+Cuando envías un informe de error, los datos que escribes llegan al buzón de
+soporte de Playzy en Pyksel AS. Usamos el informe para investigar el error. El
+correo es opcional y sirve para responderte o pedirte más detalles. El formulario
+usa una cookie temporal para comprobar el envío. Escribe a support@playzy.no si
+quieres preguntar por tu informe o pedir que se borre.
+
+
+PERMISOS DE LA APP
+
+Internet y estado de la red: para ejecutar el servidor local del juego y cargar
+imágenes de calles y mapas.
+
+Estado del Wi-Fi, multidifusión y dispositivos cercanos (app para teléfonos
+Android): para encontrar TV en la red cuando quieres usar Cast. El permiso no se
+usa para conocer tu ubicación.
+
+Cámara (solo la app para teléfono): para tomarte un selfi si quieres y para
+escanear el código QR de la TV con el iPhone. Puedes jugar sin dar acceso.
+
+Notificaciones y servicio en primer plano (Android): para mantener la partida en
+marcha mientras juegas, con una notificación visible.
+
+Red local (iPhone): el iPhone pregunta si Playzy puede usar la red local. Hace
+falta para que los invitados se conecten a la partida y para encontrar TV cuando
+quieres usar Cast. El permiso no se usa para conocer tu ubicación. En el iPhone,
+Playzy mantiene la pantalla encendida mientras la app está abierta y no usa modos
+en segundo plano.
+
+
+TUS DERECHOS
+
+Los datos de la partida se quedan en tus dispositivos. Los borras al terminar la
+partida, desinstalar la app o borrar los datos del navegador. Si tienes preguntas,
+escribe a support@playzy.no. También puedes reclamar ante la autoridad noruega de
+protección de datos (Datatilsynet): https://www.datatilsynet.no
+
+
+CAMBIOS
+
+Si Playzy cambia y se tratan datos nuevos, actualizaremos esta política antes de
+aplicar el cambio.

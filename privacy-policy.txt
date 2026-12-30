@@ -1,18 +1,18 @@
 Personvernerklæring for Playzy
 
-Sist oppdatert: 8. november 2026
+Sist oppdatert: 29. desember 2026
 Ansvarlig: Pyksel AS
 Kontakt: support@playzy.no
 
-Gjelder appene Playzy for telefon og Playzy TV.
+Gjelder appene Playzy for telefon (Android og iPhone) og Playzy TV og
+feilrapportskjemaet på playzy.no.
 
 
 KORT FORTALT
 
-Playzy er et festspill. En telefon eller en Android TV er vert for spillet på
+Playzy er et festspill. En telefon (Android eller iPhone) eller en Android TV er vert for spillet på
 ditt eget nettverk. Playzy har ingen kontoer, ingen egen analyse, ingen reklame og
-ingen egen skytjener. Vi i Pyksel AS mottar ingen opplysninger om deg eller
-spillene dine.
+ingen egen skytjener. Spilldata sendes ikke til Pyksel AS.
 
 
 HVA SOM BEHANDLES, OG HVOR
@@ -22,6 +22,18 @@ Spillernavnet du skriver inn
   Hvorfor: for å vise hvem som spiller, gjetter og vinner.
   Hvor lenge: på vertsenheten bare så lenge spillet kjører. Det lagres ikke der
   etter at vertsappen er avsluttet.
+
+Skanning av QR-kode på iPhone
+  Når du velger å skanne QR-koden på TV-en, bruker Playzy kameraet til å
+  lese romlenken på telefonen. Appen lagrer eller sender ikke kamerabildene.
+  Du kan også lime inn lenken uten å gi tilgang til kameraet.
+
+Valgfritt profilbilde
+  Du kan bruke en figur, ta en selfie eller velge et bilde på enheten.
+  Når du godkjenner utsnittet, sender Playzy en liten kopi på 96 × 96 piksler
+  til vertsenheten som deler den med enhetene i rommet, inkludert TV-en.
+  Bildet kan vises når du kobler til igjen. Du kan bytte til en figur i
+  lobbyen. Når rommet slettes, forsvinner bildet fra spillet.
 
 Spillernavn og gjenkoblingsnøkkel på din egen telefon
   Hvor: lokalt i nettleseren eller appen på din egen telefon. Det er navnet
@@ -69,7 +81,7 @@ Mapillary (Meta): gatebilder i Geografi.
 OpenFreeMap: kartfliser til kartet du gjetter på og kartet på TV-en.
   Personvernerklæring: https://openfreemap.org/privacy
 
-Google Cast og Google Play-tjenester (bare telefonappen): Når du caster fra
+Google Cast og Google Play-tjenester (Android-telefonappen): Når du caster fra
 telefonappen til en TV, er det Google som håndterer forbindelsen. Ifølge Google
 samler Cast-biblioteket i telefonappen inn anonym informasjon om bruken av Cast:
 søk etter enheter, økter, informasjon om enheten og om appen. Opplysningene
@@ -78,6 +90,28 @@ ikke med andre. Verken vi eller du kan skru av denne innsamlingen eller slette
 dataene. Dette styres av Google og ikke av oss.
   Googles beskrivelse: https://developers.google.com/cast/docs/android_sender/data_disclosure
   Googles personvernerklæring: https://policies.google.com/privacy
+
+Google Play-vurderinger (bare Android-telefonappen): Etter et fullført spill kan
+Google Play vise en frivillig vurderingsdialog. Hvis du sender inn en
+vurdering, håndterer Google Play stjernene og eventuell tekst. Vurderingen
+kan vises offentlig på Google Play. I en lukket test kan Google dele den
+privat med utvikleren. Du kan slette vurderingen fra Google Play-kontoen din.
+Appen lagrer lokalt om den har forsøkt å åpne dialogen, slik at den bare
+prøver å vise den én gang per installasjon.
+  Googles beskrivelse: https://developer.android.com/guide/playcore/in-app-review#data-safety
+
+Google Cast på iPhone: Når du caster fra iPhone-appen, er det Google som
+håndterer forbindelsen. Ifølge Google samler Cast-biblioteket for iOS inn
+diagnostikk og ytelsesdata, en enhets-ID, grov posisjon og informasjon om
+hvordan Cast-knappen brukes. Det brukes til analyse og for at Cast skal
+virke. Det knyttes ikke til deg og brukes ikke til sporing. Dette styres av
+Google og ikke av oss.
+  Googles personvernerklæring: https://policies.google.com/privacy
+
+AirPlay (iPhone): Når du viser spillet på TV-en med AirPlay, er det Apple som
+håndterer forbindelsen mellom iPhone og TV. Playzy sender ingen opplysninger
+til Apple.
+  Apples personvernerklæring: https://www.apple.com/no/legal/privacy/
 
 Google (gstatic.com): TV-en laster Googles Cast-rammeverk når du caster.
 
@@ -89,9 +123,17 @@ Playzy TV-appen inneholder ikke Google Play-tjenester eller Cast-biblioteket.
 
 BARN
 
-Playzy er et spill for vennegjenger og familier. Vi samler ikke inn
-personopplysninger fra noen, heller ikke fra barn. Spillernavn trenger ikke være
-ekte navn.
+Playzy er et spill for vennegjenger og familier. I selve spillet samler Pyksel
+AS ikke inn personopplysninger. Spillernavn trenger ikke være ekte navn.
+
+
+FEILRAPPORTER PÅ PLAYZY.NO
+
+Når du sender inn en feilrapport, sendes opplysningene du fyller ut til Playzys
+supportinnboks hos Pyksel AS. Vi bruker rapporten til å undersøke feilen.
+E-post er valgfritt og brukes til å svare eller be om flere detaljer. Skjemaet
+bruker en midlertidig informasjonskapsel til å kontrollere innsendingen.
+Kontakt support@playzy.no hvis du vil spørre om eller be om sletting av rapporten.
 
 
 TILLATELSER I APPEN
@@ -99,18 +141,26 @@ TILLATELSER I APPEN
 Internett og nettverksstatus: for å kjøre den lokale spillserveren og hente
 gatebilder og kart.
 
-Wi-Fi-tilstand, multicast og enheter i nærheten (bare telefonappen): for å finne
+Wi-Fi-tilstand, multicast og enheter i nærheten (Android-telefonappen): for å finne
 TV-er på nettverket når du vil caste. Tillatelsen brukes ikke til å finne
 posisjonen din.
 
-Varsler og forgrunnstjeneste: for å holde spillet i gang mens du spiller, med et
-synlig varsel.
+Kamera (bare telefonappen): for å ta en selfie hvis du velger det, og for å
+skanne QR-koden på TV-en med iPhone. Du kan spille uten å gi tilgang.
+
+Varsler og forgrunnstjeneste (Android): for å holde spillet i gang mens du
+spiller, med et synlig varsel.
+
+Lokalt nettverk (iPhone): iPhone spør om Playzy får bruke det lokale
+nettverket. Det trengs for at gjestene kan koble seg til spillet, og for å
+finne TV-er når du vil caste. Tillatelsen brukes ikke til å finne posisjonen
+din. På iPhone holder Playzy skjermen på mens appen er åpen, og bruker ingen
+bakgrunnsmoduser.
 
 
 DINE RETTIGHETER
 
-Siden vi ikke mottar eller lagrer opplysninger om deg, har vi ingenting å vise
-fram, rette eller slette. Lokale data sletter du ved å avslutte spillet,
+Spilldata ligger lokalt. Lokale data sletter du ved å avslutte spillet,
 avinstallere appen eller slette nettleserdata. Har du spørsmål, kontakt
 support@playzy.no. Du kan også klage til Datatilsynet: https://www.datatilsynet.no
 
