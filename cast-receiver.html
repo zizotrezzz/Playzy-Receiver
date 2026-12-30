@@ -4,138 +4,259 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Playzy TV</title>
-    <style>.pz-prototype{--pz-bg:#121622;--pz-surface:#202637;--pz-text:#f6f5ef;--pz-muted:#b8c0d4;--pz-line:#566078;--pz-accent:#e3fb6b;--pz-ink:#121622;--pz-success:#a7edbc;--pz-error:#ffb4a8;--pz-radius:18px;--pz-ease:cubic-bezier(.2, 0, 0, 1);color:var(--pz-text);background:var(--pz-bg)}.pz-player-object{--object-size:64px;width:var(--object-size);height:var(--object-size);flex:none;justify-content:center;align-items:center;display:inline-flex;position:relative}.pz-player-object__body{background:var(--player-color);color:#121622;width:84%;height:88%;font-size:var(--object-size);border-radius:32% 32% 22% 22%;display:block;position:relative;box-shadow:inset 0 -.035em #12162229}.pz-player-object[data-slot="2"] .pz-player-object__body{border-radius:44% 16% 24% 24%}.pz-player-object[data-slot="3"] .pz-player-object__body{border-radius:16% 44% 24% 24%}.pz-player-object[data-slot="4"] .pz-player-object__body{border-radius:42% 42% 12% 32%}.pz-player-object[data-slot="5"] .pz-player-object__body{border-radius:18% 38% 38% 18%}.pz-player-object[data-slot="6"] .pz-player-object__body{border-radius:38% 18% 18% 38%}.pz-player-object[data-slot="7"] .pz-player-object__body{border-radius:16% 16% 40% 40%}.pz-player-object[data-slot="8"] .pz-player-object__body{border-radius:45% 25% 40% 15%}.pz-player-object__eyes{background:currentColor;border-radius:40%;width:12%;height:17%;position:absolute;top:33%;left:29%;box-shadow:.24em 0}.pz-player-object__mouth{background:currentColor;border-radius:0 0 50% 50%;width:22%;height:5%;position:absolute;top:61%;left:40%}.pz-player-object__slot{letter-spacing:-.04em;font-size:.105em;font-weight:850;position:absolute;bottom:8%;right:12%}.pz-player-object[data-state=correct] .pz-player-object__mouth,.pz-player-object[data-state=winner] .pz-player-object__mouth{height:12%}.pz-player-object[data-state=wrong] .pz-player-object__mouth{border-radius:50% 50% 0 0;top:64%}.pz-player-object[data-state=submitted] .pz-player-object__eyes{height:8%;top:39%}.pz-player-object[data-state=speaking] .pz-player-object__mouth{border-radius:50%;width:15%;height:13%;left:44%}.pz-player-object[data-state=voting] .pz-player-object__eyes{transform:translate(7%)}.pz-answer{--answer-color:#ff9d91;color:#121622;background:var(--answer-color)}.pz-answer[data-choice="1"]{--answer-color:#a7c4ff}.pz-answer[data-choice="2"]{--answer-color:#f5db70}.pz-answer[data-choice="3"]{--answer-color:#9de1be}.pz-answer__shape{flex:none;font-size:1.6em;line-height:1}.pz-brand{letter-spacing:-.065em;font-size:2rem;font-weight:900;line-height:1}.pz-brand:after{content:".";color:var(--pz-accent)}@keyframes pz-arrive{0%{opacity:0;transform:translateY(18px)scale(.94)}to{opacity:1;transform:translateY(0)scale(1)}}@media (prefers-reduced-motion:reduce){.pz-prototype *,.pz-prototype :before,.pz-prototype :after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}.pz-loading{color:#f6f5ef;text-align:center;background:#121622;flex-direction:column;justify-content:center;align-items:center;gap:32px;min-height:80vh;padding:32px 24px;font-family:Inter Variable,sans-serif;display:flex}.pz-loading__brand{letter-spacing:-.065em;margin:0;font-size:clamp(48px,7vw,96px);font-weight:900;line-height:1.15}.pz-loading__status{color:#b8c0d4;max-width:32ch;margin:0;font-size:clamp(18px,2vw,28px);line-height:1.5}.pz-waiting-wave{justify-content:center;align-items:flex-end;gap:clamp(8px,1.5vw,24px);padding:24px 0 8px;display:flex}.pz-waiting-wave .pz-player-object{--object-size:clamp(48px, 8vw, 120px)}.pz-waiting-wave .pz-player-object__body{transform-origin:bottom;animation:1.8s cubic-bezier(.2,0,0,1) 2 pz-waiting-wave}.pz-waiting-wave .pz-player-object:nth-child(2) .pz-player-object__body{animation-delay:.12s}.pz-waiting-wave .pz-player-object:nth-child(3) .pz-player-object__body{animation-delay:.24s}.pz-waiting-wave .pz-player-object:nth-child(4) .pz-player-object__body{animation-delay:.36s}.playzy-dot-bounce{color:#e3fb6b;transform-origin:bottom;animation:1.8s cubic-bezier(.2,0,0,1) 2 pz-waiting-dot;display:inline-block}@keyframes pz-waiting-wave{0%,42%,to{transform:translateY(0)scale(1)}8%{transform:translateY(0)scale(1.08,.92)}20%{transform:translateY(-22%)scale(.96,1.04)}31%{transform:translateY(0)scale(1.06,.94)}}@keyframes pz-waiting-dot{0%,44%,to{transform:translateY(0)scale(1)}10%{transform:translateY(0)scale(1.1,.9)}24%{transform:translateY(-25%)scale(.95,1.05)}36%{transform:translateY(0)scale(1.08,.92)}}@media (prefers-reduced-motion:reduce){.pz-waiting-wave .pz-player-object__body,.playzy-dot-bounce{animation:none;transform:none}}</style>
-    <style>#receiver-wait{color:#f6f2e8;text-align:center;background:#121622;align-content:center;justify-items:center;gap:24px;min-height:100vh;padding:48px;font:28px/1.5 Inter Variable,sans-serif;display:grid}#receiver-wait h1{color:#e3fb6b;margin:0;font-size:80px;font-weight:900}#receiver-transport{color:#b8c0d4;margin:0;font-size:18px}#receiver-boot-error{z-index:10000;color:#f6f2e8;background:#202635;padding:24px;font:26px/1.5 sans-serif;position:fixed;inset:auto 32px 32px}#receiver-boot-error[hidden]{display:none}</style>
-    <script>
-      // Runs before CAF and the module, including when either fails to load.
-      // Never display exception messages, URLs, stacks or message payloads.
-      (function () {
-        var phases = {
-          html: 'Laster Playzy på TV-en…',
-          module: 'Starter Cast…',
-          started: 'Venter på Playzy fra vertstelefonen…',
-          sender: 'Telefonen er tilkoblet. Venter på rommet…',
-          opening: 'Åpner rommet…',
-          state: 'Åpner rommet…',
-          noRoom: 'Opprett et rom på vertstelefonen.',
-        };
-        var stage = 'html';
-        var ranks = {
-          html: 0,
-          module: 1,
-          started: 2,
-          sender: 3,
-          opening: 4,
-          state: 4,
-          noRoom: 4,
-        };
-        var transport = '';
-        var startedAt = Date.now();
-        // Only a bounded major version and a capability bit; never the full UA.
-        var chrome = /\b(?:Chrome|Chromium)\/(\d{1,3})(?:\.|\b)/.exec(
-          navigator.userAgent,
-        );
-        var runtime =
-          'Chrome ' +
-          (chrome ? chrome[1] : 'ukjent') +
-          ' · kopi: ' +
-          (typeof window.structuredClone === 'function'
-            ? 'innebygd'
-            : 'reserve');
-        var failure = '';
-        var complete = false;
-        function render() {
-          var status = document.getElementById('receiver-boot-phase');
-          if (status) status.textContent = phases[stage];
-          var details = document.getElementById('receiver-transport');
-          if (details) {
-            details.textContent = transport;
-            details.hidden =
-              complete || !transport || Date.now() - startedAt < 8000;
-          }
-          var alert = document.getElementById('receiver-boot-error');
-          if (alert) {
-            alert.hidden = !failure;
-            alert.textContent =
-              'TV-mottakeren stoppet (' +
-              failure +
-              '). ' +
-              runtime +
-              '. Koble fra Cast og prøv igjen.';
-          }
-        }
-        function fail(name) {
-          if (complete) return;
-          failure =
-            /^(Error|TypeError|SyntaxError|ReferenceError|RangeError|URIError|EvalError)$/.test(
-              typeof name === 'string' ? name : '',
-            )
-              ? name
-              : 'Error';
-          render();
-        }
-        window.playzyReceiverBoot = {
-          phase: function (next) {
-            if (Object.prototype.hasOwnProperty.call(phases, next)) {
-              if (ranks[next] < ranks[stage]) return;
-              stage = next;
-              if (next === 'opening') {
-                complete = false;
-                failure = '';
-                startedAt = Date.now();
-              }
-              if (next === 'state' || next === 'noRoom') {
-                complete = true;
-                failure = '';
-              }
-              render();
-            }
-          },
-          transport: function (messages, snapshots, senders) {
-            transport =
-              'Cast-tilkoblinger: ' +
-              senders +
-              ' · Meldinger: ' +
-              messages +
-              ' · Tilstander: ' +
-              snapshots +
-              ' · ' +
-              runtime;
-            render();
-          },
-        };
-        window.addEventListener(
-          'error',
-          function (event) {
-            if (
-              event.target &&
-              event.target !== window &&
-              event.target.tagName !== 'SCRIPT'
-            )
-              return;
-            fail(event.error && event.error.name);
-          },
-          true,
-        );
-        window.addEventListener('unhandledrejection', function (event) {
-          fail(event.reason && event.reason.name);
-        });
-        document.addEventListener('DOMContentLoaded', render);
-      })();
-    </script>
-    <script type="module" crossorigin src="./assets/cast-receiver-r_FlY2vj.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/cast-receiver-CfeT35Cv.css">
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #121622;
+      }
+      iframe {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+    </style>
+    <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
   </head>
   <body>
-    <div id="app" role="status">
-      <section id="receiver-wait">
-        <h1>playzy.</h1>
-        <div class="pz-waiting-wave" aria-hidden="true"><span class="pz-player-object" data-slot="1" data-state="waiting" aria-hidden="true" style="--player-color:#25C2E5"><span class="pz-player-object__body"><span class="pz-player-object__eyes"></span><span class="pz-player-object__mouth"></span><span class="pz-player-object__slot">01</span></span></span><span class="pz-player-object" data-slot="3" data-state="waiting" aria-hidden="true" style="--player-color:#F95D9B"><span class="pz-player-object__body"><span class="pz-player-object__eyes"></span><span class="pz-player-object__mouth"></span><span class="pz-player-object__slot">03</span></span></span><span class="pz-player-object" data-slot="2" data-state="waiting" aria-hidden="true" style="--player-color:#FFD43B"><span class="pz-player-object__body"><span class="pz-player-object__eyes"></span><span class="pz-player-object__mouth"></span><span class="pz-player-object__slot">02</span></span></span><span class="pz-player-object" data-slot="4" data-state="waiting" aria-hidden="true" style="--player-color:#4FD18B"><span class="pz-player-object__body"><span class="pz-player-object__eyes"></span><span class="pz-player-object__mouth"></span><span class="pz-player-object__slot">04</span></span></span></div>
-        <p id="receiver-boot-phase">Laster Playzy på TV-en…</p>
-        <p id="receiver-transport" hidden></p>
-      </section>
-    </div>
-    <aside id="receiver-boot-error" role="alert" hidden></aside>
-    <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
+    <script>
+      // One Cast connection, one look per app generation. Phones update at
+      // their own pace, so this page shows each the TV view it was made for:
+      //   1  Playzy up to 1.0.x
+      //   2  Playzy 1.2 and later
+      // Only this page talks to the Cast SDK. The views get it through
+      // playzyCastView() and need not know that they are embedded.
+      (function () {
+        var NAMESPACE = 'urn:x-cast:org.playzy.display';
+        var VIEWS = { 1: 'cast-view-1.html', 2: 'cast-view-2.html' };
+        var MEMORY = 'playzy.castView.v1';
+        var MAX_WAITING = 4000;
+        var LOAD_LIMIT_MS = 20000;
+
+        var framework = window.cast.framework;
+        var context = framework.CastReceiverContext.getInstance();
+        var started = false;
+        var current = null; // The view on screen.
+        var next = null; // A view that is loading to replace it.
+        var owner = null; // The phone whose game is on the TV.
+        var joining = null; // The phone that connected last.
+        var viewOfHost = {};
+        var partial = null;
+
+        function remembered() {
+          try {
+            var saved = Number(window.localStorage.getItem(MEMORY));
+            if (VIEWS[saved]) return saved;
+          } catch (error) {
+            // Storage is unavailable; start with the look most phones use.
+          }
+          return 1;
+        }
+        function remember(id) {
+          try {
+            window.localStorage.setItem(MEMORY, String(id));
+          } catch (error) {
+            // Only decides what to load first next time.
+          }
+        }
+
+        function open(id) {
+          var frame = document.createElement('iframe');
+          var view = {
+            id: id,
+            frame: frame,
+            onMessage: null,
+            onSender: [],
+            waiting: [],
+            overflow: false,
+          };
+          frame.allow = 'autoplay; screen-wake-lock';
+          frame.title = 'Playzy';
+          frame.src = VIEWS[id];
+          document.body.insertBefore(frame, document.body.firstChild);
+          return view;
+        }
+
+        function deliver(view, event) {
+          if (view.onMessage) view.onMessage(event);
+          else if (view.waiting.length < MAX_WAITING) view.waiting.push(event);
+          else view.overflow = true;
+        }
+
+        /** The replacement can receive now: fill it, then take the old away. */
+        function show(view) {
+          var old = current;
+          current = view;
+          next = null;
+          clearTimeout(view.timer);
+          var waiting = view.waiting;
+          view.waiting = [];
+          waiting.forEach(function (event) {
+            view.onMessage(event);
+          });
+          if (view.overflow && owner) {
+            view.overflow = false;
+            context.sendCustomMessage(NAMESPACE, owner, 'ready');
+          }
+          if (old) old.frame.remove();
+          remember(view.id);
+        }
+
+        function abandon(view) {
+          if (next !== view) return;
+          next = null;
+          view.frame.remove();
+          // Better the other look than a TV that stops.
+          view.waiting.forEach(function (event) {
+            deliver(current, event);
+          });
+        }
+
+        /** The view a new host needs, or 0 until its first room has arrived. */
+        function inspect(event) {
+          var text = event.data;
+          if (typeof text !== 'string') return 0;
+          var host = /"hostInstanceId":"([A-Za-z0-9_-]{1,128})"/.exec(
+            text.slice(0, 400),
+          );
+          if (!host) return 0;
+          if (viewOfHost[host[1]]) return viewOfHost[host[1]];
+          try {
+            var frame = JSON.parse(text);
+            if (
+              !partial ||
+              partial.host !== frame.hostInstanceId ||
+              partial.sequence !== frame.sequence ||
+              partial.count !== frame.count
+            ) {
+              if (!(frame.count >= 1 && frame.count <= 171)) return 0;
+              partial = {
+                host: frame.hostInstanceId,
+                sequence: frame.sequence,
+                count: frame.count,
+                have: 0,
+                data: [],
+                events: [],
+              };
+            }
+            if (partial.data[frame.index] !== undefined) return 0;
+            partial.data[frame.index] = String(frame.data);
+            partial.have++;
+            partial.events.push(event);
+            if (partial.have < partial.count) return 0;
+            var message = JSON.parse(partial.data.join(''));
+            var room = message.state && message.state.room;
+            if (!room) return 0;
+            var id = VIEWS[message.view]
+              ? message.view
+              : message.view > 2
+                ? 2
+                : room.showScene === undefined
+                  ? 1
+                  : 2;
+            viewOfHost[partial.host] = id;
+            return id;
+          } catch (error) {
+            return 0;
+          }
+        }
+
+        function receive(event) {
+          var sender = event.senderId;
+          var mine = !owner || owner === sender || joining === sender;
+          // Another phone that is still connected must not take the TV back.
+          if (!mine) return;
+          var wanted = event.data === 'heartbeat' ? 0 : inspect(event);
+          if (wanted) {
+            owner = sender;
+            if (joining === sender) joining = null;
+            var showing = next || current;
+            if (wanted !== showing.id) {
+              if (next) {
+                clearTimeout(next.timer);
+                next.frame.remove();
+                next = null;
+              }
+              if (wanted !== current.id) {
+                var view = open(wanted);
+                view.timer = setTimeout(function () {
+                  abandon(view);
+                }, LOAD_LIMIT_MS);
+                next = view;
+                // The rest of the room that decided it, in order.
+                (partial ? partial.events : []).forEach(function (earlier) {
+                  if (earlier !== event) deliver(view, earlier);
+                });
+              }
+            }
+            partial = null;
+          }
+          deliver(next || current, event);
+        }
+
+        function start(options) {
+          if (started) return;
+          started = true;
+          context.start(options);
+          context.addCustomMessageListener(NAMESPACE, receive);
+        }
+
+        context.addEventListener(
+          framework.system.EventType.SENDER_CONNECTED,
+          function (event) {
+            joining = event.senderId;
+            if (current)
+              current.onSender.forEach(function (handler) {
+                handler(event);
+              });
+          },
+        );
+
+        /** What an embedded view sees as window.cast. */
+        window.playzyCastView = function (viewWindow) {
+          var view =
+            next && next.frame.contentWindow === viewWindow ? next : current;
+          var facade = {
+            addCustomMessageListener: function (namespace, handler) {
+              view.onMessage = handler;
+              if (view === next) show(view);
+              else {
+                var waiting = view.waiting;
+                view.waiting = [];
+                waiting.forEach(handler);
+              }
+            },
+            addEventListener: function (type, handler) {
+              if (type === framework.system.EventType.SENDER_CONNECTED)
+                view.onSender.push(handler);
+            },
+            getSenders: function () {
+              return view === current ? context.getSenders() : [];
+            },
+            sendCustomMessage: function (namespace, senderId, data) {
+              if (view === current)
+                context.sendCustomMessage(namespace, senderId, data);
+            },
+            start: start,
+          };
+          return {
+            framework: {
+              CastReceiverContext: {
+                getInstance: function () {
+                  return facade;
+                },
+              },
+              system: framework.system,
+            },
+          };
+        };
+
+        current = open(remembered());
+      })();
+    </script>
   </body>
 </html>
